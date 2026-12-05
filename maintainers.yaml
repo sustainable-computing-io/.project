@@ -21,6 +21,7 @@ maintainers:
           - JulianLegler      # Julian Legler, TU Berlin      - Technical Committee, Repository Oversight
           - didiViking        # Diana Todea, VictoriaMetrics  - Community Engagement, Repository Oversight
           - leonorfmartins    # Leonor Oliveira, Grafana Labs - Repository Oversight
+          - granman3          # Granite Tait                  - Technical Committee, Repository Oversight
       - name: "emeritus-maintainers"
         managed: false
         members:            # Last cycle
